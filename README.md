@@ -14,7 +14,7 @@
 [![Watch the Demo Video](https://img.youtube.com/vi/uzJn1v4SRGo/hqdefault.jpg)](https://youtu.be/uzJn1v4SRGo)
 
 *(Click the thumbnail above to watch the full demonstration video on YouTube)*
-![Robot Full Assembly](media/pic_4.jpeg)
+
 
 
 ---
@@ -86,7 +86,7 @@ To ensure true modularity and simplify fault isolation, the robot uses a **distr
 
 ```text
 modular-omni-wheel-mobile-manipulator/
-├── firmware/       # ESP32-S3 (Base & Arm) and ESP32-CAM source code
+├── firmware/       # ESP32-S3 Base & (Arm and ESP32-CAM source code)
 ├── docs/           # Full VDI 2206 Technical Report (PDF), schematics, and CAD drawings
 ├── media/          # Hardware photos, CAD renders, and HMI screenshots
 └── README.md       # Project engineering dossier
